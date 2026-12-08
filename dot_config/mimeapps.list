@@ -39,6 +39,8 @@ x-scheme-handler/discord=vesktop.desktop
 x-scheme-handler/about=vivaldi-stable.desktop
 x-scheme-handler/unknown=vivaldi-stable.desktop
 x-scheme-handler/mailto=vivaldi-stable.desktop
+x-scheme-handler/openvpn=openvpn-connect.desktop
+x-scheme-handler/openvpn-connect=openvpn-connect.desktop
 
 [Added Associations]
 inode/directory=yazi.desktop
@@ -52,3 +54,5 @@ application/x-extension-shtml=vivaldi-stable.desktop;vivaldi-stable.desktop;
 application/xhtml+xml=vivaldi-stable.desktop;vivaldi-stable.desktop;
 application/x-extension-xhtml=vivaldi-stable.desktop;vivaldi-stable.desktop;
 application/x-extension-xht=vivaldi-stable.desktop;vivaldi-stable.desktop;
+x-scheme-handler/openvpn=openvpn-connect.desktop;
+x-scheme-handler/openvpn-connect=openvpn-connect.desktop;

@@ -19,12 +19,17 @@ region)
   g=$(slurp -d)
   [ -z "$g" ] && exit 1
   grim -g "$g" "$filepath/$date.png"
+  grim -g "$g" - | wl-copy
+  notify-send -u normal "Region saved: 
+    $filepath/$date.png"
   ;;
 window)
-  notify-send -u normal "$fullpath/$date.png"
   g=$(mmsg get focusing-client | jq -r '"\(.x),\(.y) \(.width)x\(.height)"')
   [ -z "$g" ] && exit 1
   grim -g "$g" "$fullpath/$date.png"
+  grim -g "$g" - | wl-copy
+  notify-send -u normal "Window saved: 
+    $fullpath/$date.png"
   ;;
 freeze)
   p=$(mktemp -u).fifo
@@ -52,5 +57,10 @@ freeze-region)
   kill "$wp" 2>/dev/null
   rm -f "$p"
   ;;
-*) grim "$filepath/$date.png" ;;
+*)
+  grim "$filepath/$date.png"
+  grim - | wl-copy
+  notify-send -u normal "Fullscreen saved: 
+    $filepath/$date.png"
+  ;;
 esac

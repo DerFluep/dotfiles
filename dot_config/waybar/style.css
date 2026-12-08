@@ -159,9 +159,15 @@
   border-radius: 7px;
 }
 
+#layout {
+  border-right: 1px solid @border;
+  border-radius: 7px;
+}
+
 #window {
     font-weight: bold;
     color: @fg;
+    padding-left: 5px;
 }
 
 #workspaces {
