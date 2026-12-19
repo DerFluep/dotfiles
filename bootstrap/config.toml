@@ -7,5 +7,5 @@ command = "tuigreet"
 user = "greeter"
 
 [initial_session]
-command = "niri-session"
+command = "mango"
 user = "jp"

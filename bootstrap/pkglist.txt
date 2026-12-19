@@ -34,13 +34,13 @@ linux-cachyos-lts-headers
 linux-firmware
 mako
 man-db
+mangowm
 mediainfo
 mesa
 mpv
 ncdu
 neovim
 nfs-utils
-niri
 noto-fonts-emoji
 nwg-look
 openssh
