@@ -45,6 +45,7 @@ noto-fonts-emoji
 nwg-look
 openssh
 pacman-contrib
+paru
 pavucontrol
 perl-image-exiftool
 pipewire
@@ -54,7 +55,6 @@ qt5-wayland
 qt6ct
 qt6-wayland
 reflector
-ripdrag
 ripgrep
 slurp
 swaybg

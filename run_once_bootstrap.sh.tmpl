@@ -6,7 +6,7 @@ if [[ "$run" == y ]]; then
   # Install base packages
   readarray -t pkgarray < ~/.local/share/chezmoi/bootstrap/pkglist.txt
 	pkgstring=$(printf '%s ' "${pkgarray[@]}")
-	paru -S --needed $pkgstring
+	sudo pacman -Syu --needed $pkgstring
 	echo "Base packages installed!"
 
 	# Install additional PC packages
@@ -26,13 +26,8 @@ if [[ "$run" == y ]]; then
   # Always use the local AdGuard DNS server
   sudo mkdir /etc/systemd/resolved.conf.d
   sudo cp /etc/resolv.conf /etc/resolv.conf.bak
-  {{ if .pc }}
   sudo cp ~/.local/share/chezmoi/bootstrap/nofallback_pc.conf /etc/systemd/resolved.conf.d/nofallback.conf
   sudo ln -sf /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
-  {{ else }}
-  sudo cp ~/.local/share/chezmoi/bootstrap/nofallback_laptop.conf /etc/systemd/resolved.conf.d/nofallback.conf
-  sudo ln -sf /run/systemd/resolve/resolv.conf /etc/resolv.conf
-  {{ end }}
   echo "No DNS fallback configured!"
 
 	# add NAS to fstab
