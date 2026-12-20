@@ -1,4 +1,4 @@
-function nv --wraps=helix --description 'alias nv to neovim'
+function nv --wraps="neovim" --description Neovim
     nvim $argv
 
 end

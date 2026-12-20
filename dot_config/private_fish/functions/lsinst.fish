@@ -1,3 +1,3 @@
-function lsinst --wraps='sudo pacman -Qe' --description 'alias lsinst=sudo pacman -Qe'
+function lsinst --wraps='sudo pacman -Qe' --description 'List installed packages'
     sudo pacman -Qe $argv
 end
