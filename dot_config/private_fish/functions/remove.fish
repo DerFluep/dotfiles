@@ -1,4 +1,4 @@
 function remove --wraps="sudo pacman -R" --description "Remove a package, its dependencies and configs"
-    sudo pacman -R $argv
-    pacman -Qdtq | sudo pacman -Rns -
+    sudo pacman -Rn $argv
+    pacman -Qdtq | sudo pacman -Rn -
 end
