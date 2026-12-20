@@ -19,7 +19,7 @@ play = [
 ]
 open = [
   { run = "xdg-open %s1",    desc = "Open", for = "linux" },
-  { run = "cp %s1 ~/.config/wallpaper/wallpaper.png; killall swaybg; niri msg action spawn -- swaybg -i ~/.config/wallpaper/wallpaper.png", desc = "Set as Wallpaper", for = "unix" },
+  { run = "cp %s1 ~/.config/wallpaper/wallpaper.png; killall swaybg; mmsg dispatch spawn,swaybg -i ~/.config/wallpaper/wallpaper.png", desc = "Set as Wallpaper", for = "unix" },
 ]
 
 [preview]
