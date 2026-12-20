@@ -40,6 +40,11 @@ if [[ "$run" == y ]]; then
   	echo "Added NAS to fstab!"
 	fi
 
+  # setup rust
+  rustup default stable
+  rustup component add rust-analyzer
+  rustup component add rustfmt
+
 	# undervolt the GPU
 	{{ if .pc }}
 	echo "Pls open LACT and follow the instructions!"
