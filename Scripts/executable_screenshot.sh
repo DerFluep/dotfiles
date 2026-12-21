@@ -6,8 +6,10 @@ if [[ $title =~ ^steam_app_ ]]; then
 fi
 
 # remove leading and trailing whitespace
+title=$(echo "$title" | sed -e 's/ *$//')
 title=$(echo "$title" | sed -e 's/^[ \t]*//')
-title=$(echo "$title" | sed -e 's/\ *$//g')
+# change space to _
+title=$(echo ${title// /_})
 
 filepath=~/nas/data/Photos/Screenshots
 fullpath="${filepath}/${title}"
