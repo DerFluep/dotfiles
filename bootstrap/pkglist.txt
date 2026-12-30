@@ -2,6 +2,7 @@
 age
 archlinux-contrib
 base-devel
+breeze-cursors
 btop
 btrfs-assistant
 btrfs-progs
